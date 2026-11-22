@@ -3,6 +3,42 @@
   "image": "tomcat",
   "line": "10.1",
   "version": "10.1.62",
+  "tag": "10.1.62-202611220803",
+  "digest": "sha256:89b9633dfdd1735b7869580e775598b31bdaff30e70c16ffdee3061eef0b0b59",
+  "built_at": "2026-11-22T08:05:50Z",
+  "reasons": [
+   "new fixable vulns: CVE-2026-18374, CVE-2026-19499, CVE-2026-19542, CVE-2026-5435, CVE-2026-6238, CVE-2026-6368, CVE-2026-6791, CVE-2026-77117, CVE-2026-80489, CVE-2026-8674"
+  ],
+  "size_mb": 71.8,
+  "packages": 63,
+  "vulns": {
+   "critical": 0,
+   "high": 8,
+   "medium": 25,
+   "low": 15,
+   "fixable": 15
+  },
+  "baseline": {
+   "ref": "tomcat:10.1.62-jdk21-temurin",
+   "size_mb": 248.4,
+   "vulns": {
+    "critical": 0,
+    "high": 0,
+    "medium": 30,
+    "low": 5,
+    "fixable": 1
+   }
+  },
+  "changes": {
+   "added": [],
+   "removed": [],
+   "updated": []
+  }
+ },
+ {
+  "image": "tomcat",
+  "line": "10.1",
+  "version": "10.1.62",
   "tag": "10.1.62-202611210820",
   "digest": "sha256:8a154c0e869238fe154439a0cd3a8198535986ffcbd7d43b593962dc956238ca",
   "built_at": "2026-11-21T08:25:00Z",
