@@ -3,6 +3,47 @@
   "image": "tomcat",
   "line": "10.1",
   "version": "10.1.62",
+  "tag": "10.1.62-202611230911",
+  "digest": "sha256:9071cee86a4807ce4e70ede8937863fd47462078685a2d783e1a5a8527d5f8dd",
+  "built_at": "2026-11-23T09:14:00Z",
+  "reasons": [
+   "BASE_IMAGE updated"
+  ],
+  "size_mb": 71.8,
+  "packages": 63,
+  "vulns": {
+   "critical": 0,
+   "high": 8,
+   "medium": 11,
+   "low": 14,
+   "fixable": 0
+  },
+  "baseline": {
+   "ref": "tomcat:10.1.62-jdk21-temurin",
+   "size_mb": 248.4,
+   "vulns": {
+    "critical": 0,
+    "high": 0,
+    "medium": 30,
+    "low": 5,
+    "fixable": 1
+   }
+  },
+  "changes": {
+   "added": [],
+   "removed": [],
+   "updated": [
+    "base-files 13.8+deb13u7 -> 13.8+deb13u8",
+    "libc-bin 2.41-12+deb13u4 -> 2.41-12+deb13u5",
+    "libc6 2.41-12+deb13u4 -> 2.41-12+deb13u5",
+    "libfreetype6 2.13.3+dfsg-1+deb13u1 -> 2.13.3+dfsg-1+deb13u2"
+   ]
+  }
+ },
+ {
+  "image": "tomcat",
+  "line": "10.1",
+  "version": "10.1.62",
   "tag": "10.1.62-202611220803",
   "digest": "sha256:89b9633dfdd1735b7869580e775598b31bdaff30e70c16ffdee3061eef0b0b59",
   "built_at": "2026-11-22T08:05:50Z",
