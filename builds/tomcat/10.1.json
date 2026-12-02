@@ -3,6 +3,42 @@
   "image": "tomcat",
   "line": "10.1",
   "version": "10.1.62",
+  "tag": "10.1.62-202612022247",
+  "digest": "sha256:56022f9b59a89ee6f46e7043fa78d4a783b23dd76113abdd255b50303dad50f1",
+  "built_at": "2026-12-02T22:51:25Z",
+  "reasons": [
+   "JDK_IMAGE updated"
+  ],
+  "size_mb": 71.8,
+  "packages": 63,
+  "vulns": {
+   "critical": 0,
+   "high": 9,
+   "medium": 17,
+   "low": 14,
+   "fixable": 0
+  },
+  "baseline": {
+   "ref": "tomcat:10.1.62-jdk21-temurin",
+   "size_mb": 239.6,
+   "vulns": {
+    "critical": 0,
+    "high": 0,
+    "medium": 53,
+    "low": 4,
+    "fixable": 1
+   }
+  },
+  "changes": {
+   "added": [],
+   "removed": [],
+   "updated": []
+  }
+ },
+ {
+  "image": "tomcat",
+  "line": "10.1",
+  "version": "10.1.62",
   "tag": "10.1.62-202612011727",
   "digest": "sha256:9e6c82092c08a3846394e2d058e400bad285623f6b914305e0b4029e897a9796",
   "built_at": "2026-12-01T17:32:43Z",
