@@ -2,6 +2,75 @@
  {
   "image": "tomcat",
   "line": "11.0",
+  "version": "11.0.30",
+  "tag": "11.0.30-202612091252",
+  "digest": "sha256:48306ae06609c3f51edb129c46d5a4e3f8ec616fe1f4408f97ec5170a7716a07",
+  "built_at": "2026-12-09T12:55:42Z",
+  "reasons": [
+   "new upstream release 11.0.29 -> 11.0.30",
+   "JDK_IMAGE updated",
+   "new fixable vulns: CVE-2026-100290, CVE-2026-115819, CVE-2026-121757, CVE-2026-121758, CVE-2026-124024, CVE-2026-126765, CVE-2026-136270, CVE-2026-84243"
+  ],
+  "size_mb": 72.0,
+  "packages": 63,
+  "vulns": {
+   "critical": 0,
+   "high": 10,
+   "medium": 20,
+   "low": 14,
+   "fixable": 8
+  },
+  "baseline": {
+   "ref": "tomcat:11.0.30-jdk21-temurin",
+   "size_mb": 260.0,
+   "vulns": {
+    "critical": 0,
+    "high": 0,
+    "medium": 48,
+    "low": 4,
+    "fixable": 11
+   }
+  },
+  "changes": {
+   "added": [],
+   "removed": [],
+   "updated": [
+    "bootstrap 11.0.29 -> 11.0.30",
+    "catalina 11.0.29 -> 11.0.30",
+    "catalina-ant 11.0.29 -> 11.0.30",
+    "catalina-ha 11.0.29 -> 11.0.30",
+    "catalina-ssi 11.0.29 -> 11.0.30",
+    "catalina-storeconfig 11.0.29 -> 11.0.30",
+    "catalina-tribes 11.0.29 -> 11.0.30",
+    "jasper 11.0.29 -> 11.0.30",
+    "jasper-el 11.0.29 -> 11.0.30",
+    "tomcat-api 11.0.29 -> 11.0.30",
+    "tomcat-coyote 11.0.29 -> 11.0.30",
+    "tomcat-coyote-ffm 11.0.29 -> 11.0.30",
+    "tomcat-dbcp 11.0.29 -> 11.0.30",
+    "tomcat-i18n-cs 11.0.29 -> 11.0.30",
+    "tomcat-i18n-de 11.0.29 -> 11.0.30",
+    "tomcat-i18n-es 11.0.29 -> 11.0.30",
+    "tomcat-i18n-fr 11.0.29 -> 11.0.30",
+    "tomcat-i18n-ja 11.0.29 -> 11.0.30",
+    "tomcat-i18n-ko 11.0.29 -> 11.0.30",
+    "tomcat-i18n-pt-BR 11.0.29 -> 11.0.30",
+    "tomcat-i18n-ru 11.0.29 -> 11.0.30",
+    "tomcat-i18n-zh-CN 11.0.29 -> 11.0.30",
+    "tomcat-jdbc 11.0.29 -> 11.0.30",
+    "tomcat-jni 11.0.29 -> 11.0.30",
+    "tomcat-juli 11.0.29 -> 11.0.30",
+    "tomcat-util 11.0.29 -> 11.0.30",
+    "tomcat-util-scan 11.0.29 -> 11.0.30",
+    "tomcat-websocket 11.0.29 -> 11.0.30",
+    "websocket-api 11.0.29 -> 11.0.30",
+    "websocket-client-api 11.0.29 -> 11.0.30"
+   ]
+  }
+ },
+ {
+  "image": "tomcat",
+  "line": "11.0",
   "version": "11.0.29",
   "tag": "11.0.29-202612022247",
   "digest": "sha256:5c19b69b34387f010db24054a0f51af40c37ac47c0e3ffeee8f303a07393ee3f",

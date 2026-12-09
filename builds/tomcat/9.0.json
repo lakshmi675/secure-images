@@ -2,6 +2,73 @@
  {
   "image": "tomcat",
   "line": "9.0",
+  "version": "9.0.125",
+  "tag": "9.0.125-202612091252",
+  "digest": "sha256:c669668a63c2996bcab26aaa1f44d06a26728890b4b0bce0caefe38c035281f1",
+  "built_at": "2026-12-09T12:56:45Z",
+  "reasons": [
+   "new upstream release 9.0.124 -> 9.0.125",
+   "JDK_IMAGE updated",
+   "new fixable vulns: CVE-2026-100290, CVE-2026-115819, CVE-2026-121757, CVE-2026-121758, CVE-2026-124024, CVE-2026-126765, CVE-2026-136270, CVE-2026-84243"
+  ],
+  "size_mb": 65.2,
+  "packages": 61,
+  "vulns": {
+   "critical": 0,
+   "high": 10,
+   "medium": 20,
+   "low": 14,
+   "fixable": 8
+  },
+  "baseline": {
+   "ref": "tomcat:9.0.125-jdk17-temurin",
+   "size_mb": 247.1,
+   "vulns": {
+    "critical": 0,
+    "high": 0,
+    "medium": 48,
+    "low": 4,
+    "fixable": 11
+   }
+  },
+  "changes": {
+   "added": [],
+   "removed": [],
+   "updated": [
+    "bootstrap 9.0.124 -> 9.0.125",
+    "catalina 9.0.124 -> 9.0.125",
+    "catalina-ant 9.0.124 -> 9.0.125",
+    "catalina-ha 9.0.124 -> 9.0.125",
+    "catalina-ssi 9.0.124 -> 9.0.125",
+    "catalina-storeconfig 9.0.124 -> 9.0.125",
+    "catalina-tribes 9.0.124 -> 9.0.125",
+    "jasper 9.0.124 -> 9.0.125",
+    "jasper-el 9.0.124 -> 9.0.125",
+    "tomcat-api 9.0.124 -> 9.0.125",
+    "tomcat-coyote 9.0.124 -> 9.0.125",
+    "tomcat-coyote-ffm 9.0.124 -> 9.0.125",
+    "tomcat-dbcp 9.0.124 -> 9.0.125",
+    "tomcat-i18n-cs 9.0.124 -> 9.0.125",
+    "tomcat-i18n-de 9.0.124 -> 9.0.125",
+    "tomcat-i18n-es 9.0.124 -> 9.0.125",
+    "tomcat-i18n-fr 9.0.124 -> 9.0.125",
+    "tomcat-i18n-ja 9.0.124 -> 9.0.125",
+    "tomcat-i18n-ko 9.0.124 -> 9.0.125",
+    "tomcat-i18n-pt-BR 9.0.124 -> 9.0.125",
+    "tomcat-i18n-ru 9.0.124 -> 9.0.125",
+    "tomcat-i18n-zh-CN 9.0.124 -> 9.0.125",
+    "tomcat-jdbc 9.0.124 -> 9.0.125",
+    "tomcat-jni 9.0.124 -> 9.0.125",
+    "tomcat-juli 9.0.124 -> 9.0.125",
+    "tomcat-util 9.0.124 -> 9.0.125",
+    "tomcat-util-scan 9.0.124 -> 9.0.125",
+    "tomcat-websocket 9.0.124 -> 9.0.125"
+   ]
+  }
+ },
+ {
+  "image": "tomcat",
+  "line": "9.0",
   "version": "9.0.124",
   "tag": "9.0.124-202612022247",
   "digest": "sha256:dc5d5b5fde6deaf4beb6ec9e490bb325910f1cb210e8643362cce571f91b7cab",
