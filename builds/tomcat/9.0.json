@@ -3,6 +3,45 @@
   "image": "tomcat",
   "line": "9.0",
   "version": "9.0.125",
+  "tag": "9.0.125-202612101526",
+  "digest": "sha256:429e9ba16d60441ff554076853f6d58b830295367549352b35fa9a4b6ba13e37",
+  "built_at": "2026-12-10T15:29:23Z",
+  "reasons": [
+   "BASE_IMAGE updated"
+  ],
+  "size_mb": 65.2,
+  "packages": 61,
+  "vulns": {
+   "critical": 0,
+   "high": 9,
+   "medium": 15,
+   "low": 12,
+   "fixable": 0
+  },
+  "baseline": {
+   "ref": "tomcat:9.0.125-jdk17-temurin",
+   "size_mb": 247.1,
+   "vulns": {
+    "critical": 0,
+    "high": 0,
+    "medium": 48,
+    "low": 4,
+    "fixable": 13
+   }
+  },
+  "changes": {
+   "added": [],
+   "removed": [],
+   "updated": [
+    "libc-bin 2.41-12+deb13u5 -> 2.41-12+deb13u6",
+    "libc6 2.41-12+deb13u5 -> 2.41-12+deb13u6"
+   ]
+  }
+ },
+ {
+  "image": "tomcat",
+  "line": "9.0",
+  "version": "9.0.125",
   "tag": "9.0.125-202612091252",
   "digest": "sha256:c669668a63c2996bcab26aaa1f44d06a26728890b4b0bce0caefe38c035281f1",
   "built_at": "2026-12-09T12:56:45Z",
