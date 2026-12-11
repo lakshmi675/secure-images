@@ -3,6 +3,32 @@
   "image": "tomcat",
   "line": "10.1",
   "version": "10.1.63",
+  "tag": "10.1.63-202612111628",
+  "digest": "sha256:0cd58ce5babd0fbc979434fffc85fbfb01b328074fe111da07c3d74c02fc0587",
+  "built_at": "2026-12-11T16:30:44Z",
+  "reasons": [
+   "JDK_IMAGE updated"
+  ],
+  "size_mb": 71.9,
+  "packages": 63,
+  "vulns": {
+   "critical": 0,
+   "high": 9,
+   "medium": 15,
+   "low": 12,
+   "fixable": 0
+  },
+  "baseline": null,
+  "changes": {
+   "added": [],
+   "removed": [],
+   "updated": []
+  }
+ },
+ {
+  "image": "tomcat",
+  "line": "10.1",
+  "version": "10.1.63",
   "tag": "10.1.63-202612101526",
   "digest": "sha256:57ccccf30bf6c8d98b671d6c6e19fac8acb2b401aade9990d79e3fe1d89a5d2a",
   "built_at": "2026-12-10T15:30:56Z",
